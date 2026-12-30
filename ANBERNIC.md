@@ -34,3 +34,10 @@ https://github.com/ROCKNIX/rocknix-joypad - likely required for the controller.
 ## Still unchanged against anbernic config
 
 * board-2.json
+
+# With apologies to Steel01/Webgeek and LineageOS Actual
+
+## Useful bits
+
+* Installing magisk into the device made things WAYYYY easier. Creating a boot.img out of the raw stock dump through the on-device app made `su` mode a hoot.
+* https://github.com/tiann/adb_root as easy logistics to just get the adbd daemon running as expected
